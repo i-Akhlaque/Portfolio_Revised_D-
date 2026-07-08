@@ -1,13 +1,7 @@
 # 🚀 Akhlaque Nabi Portfolio
 
-<p align="center">
-  <img src="./assets/banner.png" alt="Portfolio Banner" />
-</p>
-
-<p align="center">
-  <a href="LIVE_DEMO">🌐 Live Demo</a> •
   <a href="https://github.com/i-Akhlaque">GitHub</a> •
-  <a href="YOUR_LINKEDIN">LinkedIn</a>
+  <a href="[YOUR_LINKEDIN](https://www.linkedin.com/in/akhlaque-nabi-201a922a9/)">LinkedIn</a>
 </p>
 
 ---
