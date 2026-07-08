@@ -35,30 +35,6 @@ A modern, fully responsive developer portfolio showcasing my projects, technical
 
 ---
 
-## 🖼 Preview
-
-### Home
-
-![Home](./screenshots/home.png)
-
-### About
-
-![About](./screenshots/about.png)
-
-### Skills
-
-![Skills](./screenshots/skills.png)
-
-### Projects
-
-![Projects](./screenshots/projects.png)
-
-### Contact
-
-![Contact](./screenshots/contact.png)
-
----
-
 ## 🛠 Tech Stack
 
 ### Frontend
